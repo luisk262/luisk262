@@ -1,28 +1,19 @@
-# Hi 👋, I'm Luis Alvarez  
-# Hola 👋, soy Luis Alvarez
+# Hi 👋, I'm Luis Alvarez
 
-💻 Full Stack Developer passionate about building scalable web applications and automation workflows.  
-💻 Desarrollador Full Stack apasionado por crear aplicaciones web escalables y soluciones de automatización.
+💻 Full Stack Developer passionate about building scalable web applications and automation workflows.
 
 ---
 
-## 🚀 About Me | Sobre mí
+## 🚀 About Me
 
-**EN**
 - 🔭 Full stack developer focused on modern web technologies
 - 🌱 Always learning and improving my skills
 - ⚙️ Experience building frontend, backend and cloud solutions
 - 🤖 Interested in automation and integrations
 
-**ES**
-- 🔭 Desarrollador full stack enfocado en tecnologías web modernas
-- 🌱 Siempre aprendiendo y mejorando mis habilidades
-- ⚙️ Experiencia en frontend, backend y soluciones en la nube
-- 🤖 Interesado en automatización e integraciones
-
 ---
 
-## 🛠 Tech Stack | Tecnologías
+## 🛠 Tech Stack
 
 **Frontend**
 - React
@@ -30,11 +21,12 @@
 - HTML / CSS
 
 **Backend**
-- Symfony
-- Laravel
+- node/express
 - Python
+- Laravel
+- Symfony
 
-**Cloud & Tools | Nube y Herramientas**
+**Cloud & Tools**
 - AWS
 - Google Cloud Platform (GCP)
 - n8n
@@ -42,22 +34,17 @@
 
 ---
 
-## 🤝 Collaboration | Colaboración
+## 🤝 Collaboration
 
-**EN**  
-I’m open to collaborating on interesting projects, startups, and automation solutions.
-
-**ES**  
-Estoy abierto a colaborar en proyectos interesantes, startups y soluciones de automatización.
+I'm open to collaborating on interesting projects, startups, and automation solutions.
 
 ---
 
-## 📫 Contact | Contacto
+## 📫 Contact
 
 - Email: **luisk__@hotmail.com**
 - LinkedIn: https://www.linkedin.com/in/luis-alvarez-developer/
 
 ---
 
-⭐ **Always building, always learning.**  
-⭐ **Siempre construyendo, siempre aprendiendo.**
+⭐ **Always building, always learning.**
